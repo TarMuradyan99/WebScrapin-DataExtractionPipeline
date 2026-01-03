@@ -1,0 +1,9 @@
+# Basic runtime dependencies
+requests
+httpx
+beautifulsoup4
+pandas
+numpy
+python-dotenv
+openpyxl
+xlsxwriter
